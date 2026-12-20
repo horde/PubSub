@@ -11,7 +11,7 @@
             "role": "lead"
         }
     ],
-    "time": "2026-06-28",
+    "time": "2026-12-19",
     "repositories": [],
     "require": {
         "php": "^7.4 || ^8"
@@ -33,7 +33,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-FRAMEWORK_6_0": "0.x-dev"
+            "dev-FRAMEWORK_6_1": "0.x-dev"
         }
     }
 }
